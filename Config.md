@@ -1,16 +1,19 @@
-# Configuration
-## Use env vars to configure nfetch
-Example: 
-```bash
-# ~/.bashrc
-export NFETCH_SEP=": "
-```
-## My config
-```bash
-export NFETCH_DISTRO=" "
-export NFETCH_ARCH=" "
-export NFETCH_INIT=" "
-export NFETCH_SHELL=" "
-export NFETCH_EDITOR=" "
-export NFETCH_SEP=" ⸳ "
+#   Configuration
+##  nfetch uses a config file written in dosini, which is located in either ~/.config/nfetch/config.ini or in /usr/share/doc/nfetch/config.ini
+
+My config:
+```ini
+[Keys]
+distro=" " 
+arch=" "
+init=" "
+shell=" " 
+editor=" "
+
+[Symbols]
+seperator=" ⸳ "
+pallete_symbol="◈ "
+
+[Components]
+pallete_enabled=true ; Either true or false
 ```
