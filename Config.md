@@ -1,7 +1,7 @@
 #   Configuration
-##  nfetch uses a config file written in dosini, which is located in either ~/.config/nfetch/config.ini or in /usr/share/doc/nfetch/config.ini
+nfetch uses a config file written in dosini, which is located in either ~/.config/nfetch/config.ini or in /usr/share/doc/nfetch/config.ini
 
-My config:
+## My config:
 ```ini
 [Keys]
 distro=" " 
